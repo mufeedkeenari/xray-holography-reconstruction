@@ -52,3 +52,9 @@ The comparison concerns one measured crop and one optical model. The nonlinear f
 The measured data are from Hagemann, Töpperwien, and Salditt, *Applied Physics Letters* **113**, 041109 (2018), acquired at GINIX/P10, PETRA III, DESY. The versioned dataset is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The compressed crop preserves the calibrated amplitudes in HDF5 rows `[892:1276]` and columns `[470:854]`, without changing any samples. It also preserves the deposited Fresnel numbers and effective pixel pitch of 189.5 nm. The study squares the calibrated amplitudes to obtain normalized intensities. [Original paper](https://doi.org/10.1063/1.5029927) · [Dataset v1](https://zenodo.org/records/1254004)
 
 Related work by Huhn, Lohse, Lucht, and Salditt discusses nonlinear near-field phase retrieval and compares reconstructions of the same sphere data. The figure in this repository is generated from the deposited measurements and the local fit. [Optics Express paper](https://arxiv.org/abs/2205.01099)
+
+## Software license
+
+The repository owner's original software and documentation are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Use of that material outside the permitted purposes requires separate permission from the owner.
+
+The cropped measurements and calibration information in `data/sphere-holograms.npz` retain the deposit's CC BY 4.0 license.
