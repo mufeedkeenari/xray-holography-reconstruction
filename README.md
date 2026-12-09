@@ -1,10 +1,10 @@
 # Phase retrieval from near-field X-ray holograms
 
-An in-line X-ray hologram records intensity at the detector. This study reconstructs the phase and attenuation of a field of 15 µm polystyrene spheres from four measured exposures at different propagation distances. It compares a linear reconstruction, alternating projections, and a nonlinear Fresnel fit, then uses a conjugate field to show what a single exposure leaves ambiguous.
+At one detector distance, two different fields can produce the same X-ray hologram. A deposit of four exposures of 15 µm polystyrene spheres let me test where the two predictions diverge. I reconstructed the phase and attenuation, built a second field by conjugating the first detector field, and compared their fringes at the other distances.
 
 ![Measured and predicted detector fringes, linear and nonlinear phase maps, and masked-block prediction errors](docs/phase-retrieval.png)
 
-## Results
+## Predicting the missing detector blocks
 
 The nonlinear reconstruction lowered the prediction error on the omitted detector blocks at all four distances. The values below are the mean of the four per-exposure RMSE values in normalized intensity.
 
